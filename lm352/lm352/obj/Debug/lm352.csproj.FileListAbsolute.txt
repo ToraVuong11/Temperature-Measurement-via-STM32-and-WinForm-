@@ -1,0 +1,11 @@
+D:\c#\Ex2\lm352\lm352\bin\Debug\lm352.exe.config
+D:\c#\Ex2\lm352\lm352\bin\Debug\lm352.exe
+D:\c#\Ex2\lm352\lm352\bin\Debug\lm352.pdb
+D:\c#\Ex2\lm352\lm352\obj\Debug\lm352.csproj.AssemblyReference.cache
+D:\c#\Ex2\lm352\lm352\obj\Debug\lm352.Form1.resources
+D:\c#\Ex2\lm352\lm352\obj\Debug\lm352.Properties.Resources.resources
+D:\c#\Ex2\lm352\lm352\obj\Debug\lm352.csproj.GenerateResource.cache
+D:\c#\Ex2\lm352\lm352\obj\Debug\lm352.csproj.CoreCompileInputs.cache
+D:\c#\Ex2\lm352\lm352\obj\Debug\lm352.exe
+D:\c#\Ex2\lm352\lm352\obj\Debug\lm352.pdb
+D:\c#\Ex2\lm352\lm352\obj\Debug\lm352.exe.config
